@@ -1,16 +1,24 @@
 # frontend
 
-A new Flutter project.
+An eye-clinic mobile application that offers services to patients with in need of medical checkup 
+and treatment. Also customers who are in need to purchase spectacles for their personal usage.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+## Authentication and registration pages
+registration page (manually)
+- first_name
+- last_name
+- email
+- contacts
+- password
 
-A few resources to get you started if this is your first Flutter project:
+registration using google account
+- redirect route button to google authentication.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+login page
+- email
+- password
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+login with google (if registered using google)
+- redirection button for google sign in.
