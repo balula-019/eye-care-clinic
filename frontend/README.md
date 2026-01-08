@@ -13,7 +13,7 @@ registration page (manually)
 - contacts
 - password
 
-registration using google account
+registration using google account and github
 - redirect route button to google authentication.
 
 login page
